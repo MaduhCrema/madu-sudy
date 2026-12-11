@@ -73,23 +73,4 @@ madu-sudy/
 └── README.md
 ```
 
-### `$ sync`
-
-O progresso pode ser sincronizado entre diferentes dispositivos utilizando o GitHub Gist.
-
-A conexão utiliza um token pessoal com permissão de acesso a Gists. O token é armazenado localmente no navegador de cada dispositivo, e os dados sincronizados ficam em um Gist secreto.
-
-**Primeira configuração:**
-
-1. Gerar um token do GitHub com permissão somente para Gists.
-2. Abrir o indicador de sincronização no menu superior.
-3. Conectar o dispositivo utilizando o token.
-4. Repetir a configuração nos demais dispositivos.
-
-Para interromper a conexão, utilize a opção **Desconectar este aparelho** ou revogue o token no GitHub.
-
-> Nota: um Gist secreto não equivale a armazenamento privado com controle de acesso. Evite guardar informações sensíveis nos dados sincronizados.
-
-### `$ run`
-
 Como a aplicação é estática, não é necessário instalar dependências ou executar
