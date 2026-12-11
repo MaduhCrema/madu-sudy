@@ -1,0 +1,26 @@
+[
+ {
+  "id": "work",
+  "nome": "Work 2027",
+  "sub": "Reestruturação dos servidores",
+  "cor": "red",
+  "arquivo": "trilhas/work.json",
+  "curto": "Work"
+ },
+ {
+  "id": "90days",
+  "nome": "90DaysOfDevOps",
+  "sub": "Fins de semana de 2027",
+  "cor": "green",
+  "arquivo": "trilhas/90days.json",
+  "curto": "90Days"
+ },
+ {
+  "id": "devops",
+  "nome": "DevOps",
+  "sub": "Dias úteis de 2027, chega do Notion quando estiver pronta",
+  "cor": "yellow",
+  "arquivo": null,
+  "curto": "DevOps"
+ }
+]
